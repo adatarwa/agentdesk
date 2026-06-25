@@ -1,0 +1,25 @@
+{
+  "name": "agentdesk",
+  "version": "1.0.0",
+  "description": "A lightweight local dashboard for 1-3 AI coding agents — status, activity, and cost tracking, no server setup required.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "bin": {
+    "agentdesk": "./server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adatarwa/agentdesk.git"
+  },
+  "keywords": ["claude-code", "agent", "dashboard", "monitoring", "ai-agents"]
+}
